@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Playfair_Display, DM_Sans } from "next/font/google";
+import { Playfair_Display, Inter } from "next/font/google";
 import "./globals.css";
 
 import Navbar from "@/components/Navbar";
@@ -11,14 +11,14 @@ const playfair = Playfair_Display({
   variable: "--font-playfair",
 });
 
-const dmSans = DM_Sans({
+const inter = Inter({
   subsets: ["latin"],
-  variable: "--font-dm-sans",
+  variable: "--font-inter",
 });
 
 export const metadata: Metadata = {
-  title: "PluginHive Co | Build Better Websites, Faster.",
-  description: "Discover premium, clean-coded WordPress themes and powerful plugins designed to elevate your web projects.",
+  title: "Clothory Apparel | Style That Speaks for Itself.",
+  description: "Discover thoughtfully curated fashion that effortlessly blends everyday comfort with undeniable modern style.",
 };
 
 export default function RootLayout({
@@ -27,8 +27,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className={`${playfair.variable} ${dmSans.variable}`}>
-      <body className="bg-brand-dark text-white antialiased" suppressHydrationWarning>
+    <html lang="en" className={`${playfair.variable} ${inter.variable}`}>
+      <body className="bg-brand-charcoal text-white antialiased" suppressHydrationWarning>
         <CartProvider>
           <Navbar />
           {children}

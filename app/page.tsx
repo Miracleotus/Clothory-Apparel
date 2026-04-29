@@ -1,37 +1,37 @@
 "use client";
 
 import Link from "next/link";
-import { ArrowRight, LayoutTemplate, ShoppingCart, Zap } from "lucide-react";
+import { ArrowRight, Shirt, ShoppingBag, Gem } from "lucide-react";
 import { motion, Variants } from "framer-motion";
 
 const categories = [
   {
-    icon: <LayoutTemplate size={28} />,
-    title: "Premium Themes",
-    desc: "Responsive, beautifully designed templates for any niche.",
+    icon: <Shirt size={28} />,
+    title: "Sharp Tailoring",
+    desc: "Meticulously designed pieces for your dynamic life.",
   },
   {
-    icon: <ShoppingCart size={28} />,
-    title: "E-Commerce Plugins",
-    desc: "Powerful extensions to scale your WooCommerce store.",
+    icon: <ShoppingBag size={28} />,
+    title: "Everyday Basics",
+    desc: "Versatile, timeless designs for everyday comfort.",
   },
   {
-    icon: <Zap size={28} />,
-    title: "Performance Tools",
-    desc: "Caching and SEO utilities to keep your site blazing fast.",
+    icon: <Gem size={28} />,
+    title: "Soft Loungewear",
+    desc: "The finest sustainable materials for ultimate relaxation.",
   },
 ];
 
 const whyChooseUs = [
-  { title: "Quality Over Quantity", desc: "Every theme and plugin undergoes rigorous testing for compatibility, security, and speed." },
-  { title: "Extensive Documentation", desc: "Clear, step-by-step guides and documentation to help you get started quickly." },
-  { title: "Priority Support", desc: "Your purchase comes with regular updates and priority customer support when you need it." },
+  { title: "Premium Fabrics", desc: "We source only the finest, most comfortable sustainable materials." },
+  { title: "Ethical Manufacturing", desc: "We partner with ethical manufacturers for fair trade and sustainable practices." },
+  { title: "Timeless Design", desc: "Focusing on versatile pieces that outlast fleeting fast-fashion trends." },
 ];
 
 const process = [
-  { step: "1", title: "Choose Your Solution", desc: "Browse our library and find the perfect theme or plugin for your project." },
-  { step: "2", title: "Instant Download", desc: "Complete your secure purchase and download your zip files immediately." },
-  { step: "3", title: "Install & Create", desc: "Upload to your WordPress dashboard, follow our quick-start guides, and launch your site faster than ever." },
+  { step: "1", title: "In-House Design", desc: "We design timeless, versatile pieces in-house to fit your lifestyle." },
+  { step: "2", title: "Ethical Sourcing", desc: "We source the finest sustainable materials and work with expert tailors." },
+  { step: "3", title: "Direct Delivery", desc: "We package your order with care and deliver it straight to your doorstep." },
 ];
 
 const fadeInUp: Variants = {
@@ -62,7 +62,7 @@ const staggerItem: Variants = {
 
 export default function HomePage() {
   return (
-    <main className="bg-brand-dark text-white font-body">
+    <main className="bg-brand-charcoal text-white font-body">
 
       {/* HERO */}
       <section className="relative flex min-h-screen flex-col items-center justify-center overflow-hidden px-6 pt-24 text-center">
@@ -75,16 +75,16 @@ export default function HomePage() {
           className="relative z-10 flex flex-col items-center"
         >
           <h1 className="font-display text-5xl md:text-7xl font-bold leading-tight mb-6 max-w-4xl">
-            Build Better Websites, Faster.
+            Style That Speaks for Itself.
           </h1>
           <p className="text-brand-gray max-w-2xl text-lg mb-10 leading-relaxed">
-            Welcome to PluginHive Co. Discover premium, clean-coded WordPress themes and powerful plugins designed to elevate your web projects. Whether you&apos;re an agency, freelancer, or store owner, we have the tools you need to succeed.
+            Discover thoughtfully curated fashion that effortlessly blends everyday comfort with undeniable modern style. Upgrade your wardrobe with Clothory Apparel.
           </p>
           <Link
             href="/shop"
-            className="bg-brand-teal text-brand-dark px-8 py-4 font-bold tracking-widest uppercase text-sm hover:bg-brand-teal-light transition-all inline-flex items-center gap-2 rounded-full"
+            className="bg-brand-pink text-brand-charcoal px-8 py-4 font-bold tracking-widest uppercase text-sm hover:bg-brand-pink/90 transition-all inline-flex items-center gap-2 rounded-full"
           >
-            Explore Our Catalog <ArrowRight size={16} />
+            Shop the Collection <ArrowRight size={16} />
           </Link>
         </motion.div>
       </section>
@@ -98,15 +98,15 @@ export default function HomePage() {
         className="max-w-4xl mx-auto px-6 py-24 text-center"
       >
         <h2 className="font-display text-4xl md:text-5xl font-bold mb-6">
-          Crafted for Performance and Scale.
+          Redefining the Modern Wardrobe
         </h2>
         <p className="text-brand-gray text-lg leading-relaxed">
-          We are a team of passionate developers and designers dedicated to building digital products that just work. At PluginHive Co, we believe that setting up a stunning, high-converting website shouldn&apos;t require compromising on speed or security. Our code is lightweight, our designs are modern, and our support is unmatched.
+          At Clothory Apparel, we believe your clothing is an extension of your identity. We are dedicated to creating high-quality, accessible fashion that empowers you to look and feel your absolute best, no matter where the day takes you.
         </p>
       </motion.section>
 
       {/* CATEGORIES */}
-      <section className="bg-brand-navy/30 py-24 px-6">
+      <section className="bg-white/5 py-24 px-6">
         <div className="max-w-6xl mx-auto">
           <motion.div 
             initial="initial"
@@ -115,10 +115,10 @@ export default function HomePage() {
             variants={fadeInUp}
           >
             <h2 className="font-display text-4xl md:text-5xl font-bold text-center mb-6">
-              Everything You Need to Grow
+              Curated for Your Lifestyle
             </h2>
             <p className="text-brand-gray text-center mb-16 text-lg">
-              Browse our core categories tailored to modern web creators:
+              Explore our meticulously designed collections, tailored to fit every aspect of your dynamic life. From razor-sharp tailoring to the softest loungewear, we have you covered.
             </p>
           </motion.div>
           <motion.div 
@@ -132,9 +132,9 @@ export default function HomePage() {
               <motion.div
                 variants={staggerItem}
                 key={c.title}
-                className="border border-white/10 p-6 hover:border-brand-teal/50 transition-all group rounded-2xl bg-white/2 hover:bg-white/5"
+                className="border border-white/10 p-6 hover:border-brand-pink/50 transition-all group rounded-2xl bg-white/2 hover:bg-white/5"
               >
-                <div className="text-brand-teal mb-4 group-hover:scale-110 transition-transform">
+                <div className="text-brand-pink mb-4 group-hover:scale-110 transition-transform">
                   {c.icon}
                 </div>
                 <h3 className="font-display text-xl font-bold mb-3">{c.title}</h3>
@@ -154,10 +154,10 @@ export default function HomePage() {
           variants={fadeInUp}
           className="font-display text-4xl font-bold text-center mb-16"
         >
-          The <span className="text-brand-teal">PluginHive Advantage</span>
+          The <span className="text-brand-pink">Clothory Difference</span>
         </motion.h2>
         <p className="text-brand-gray text-center max-w-2xl mx-auto mb-16 text-lg">
-          Why do thousands of developers trust our products? Because we prioritize quality over quantity. Every theme and plugin undergoes rigorous testing for compatibility, security, and speed. Plus, your purchase comes with extensive documentation, regular updates, and priority customer support.
+          We do not just manufacture clothes; we craft lasting experiences. By sourcing premium fabrics, partnering with ethical manufacturers, and focusing on timeless, versatile designs, we ensure that quality, comfort, and conscience are stitched into every single garment.
         </p>
         <motion.div 
           variants={staggerContainer}
@@ -176,17 +176,26 @@ export default function HomePage() {
       </section>
 
       {/* PROCESS */}
-      <section className="bg-brand-navy/30 py-24 px-6">
+      <section className="bg-white/5 py-24 px-6">
         <div className="max-w-4xl mx-auto">
           <motion.h2 
             initial="initial"
             whileInView="whileInView"
             viewport={{ once: true, margin: "-50px" }}
             variants={fadeInUp}
-            className="font-display text-4xl font-bold text-center mb-16"
+            className="font-display text-4xl font-bold text-center mb-6"
           >
-            From Download to Launch in Minutes
+            From Sketch to Your Wardrobe
           </motion.h2>
+          <motion.p 
+            initial="initial"
+            whileInView="whileInView"
+            viewport={{ once: true, margin: "-50px" }}
+            variants={fadeInUp}
+            className="text-brand-gray text-center mb-16 text-lg"
+          >
+            Our approach is simple and transparent. We design timeless pieces in-house, source the finest sustainable materials, and work with expert tailors to bring our vision to life. Finally, we package your order with care and deliver it straight to your doorstep.
+          </motion.p>
           <motion.div 
             variants={staggerContainer}
             initial="initial"
@@ -196,7 +205,7 @@ export default function HomePage() {
           >
             {process.map((p) => (
               <motion.div variants={staggerItem} key={p.step} className="flex gap-8 items-start border-b border-white/10 pb-8">
-                <span className="font-display text-5xl font-bold text-brand-teal/40 shrink-0">
+                <span className="font-display text-5xl font-bold text-brand-pink/40 shrink-0">
                   {p.step}
                 </span>
                 <div>
@@ -218,16 +227,16 @@ export default function HomePage() {
         className="py-32 px-6 text-center"
       >
         <h2 className="font-display text-4xl md:text-6xl font-bold mb-6">
-          Ready to Upgrade Your Website?
+          Ready to Elevate Your Everyday Look?
         </h2>
         <p className="text-brand-gray max-w-xl mx-auto mb-10 text-lg">
-          Join a growing community of web professionals building better digital experiences with PluginHive Co.
+          Join the Clothory community today. Subscribe to our newsletter to receive exclusive updates, styling tips, and 15% off your very first order.
         </p>
         <Link
-          href="/shop"
-          className="bg-brand-teal text-brand-dark px-10 py-4 uppercase tracking-widest text-sm font-bold hover:bg-brand-teal-light transition-all inline-block rounded-full"
+          href="#subscribe"
+          className="bg-brand-pink text-brand-charcoal px-10 py-4 uppercase tracking-widest text-sm font-bold hover:bg-brand-pink/90 transition-all inline-block rounded-full"
         >
-          Shop All Products
+          Join the List
         </Link>
       </motion.section>
 

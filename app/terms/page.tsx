@@ -1,48 +1,32 @@
-"use client";
+import { Metadata } from "next";
 
-import { motion } from "framer-motion";
+export const metadata: Metadata = {
+  title: "Terms and Conditions | Clothory Apparel",
+  description: "Terms and Conditions for Clothory Apparel.",
+};
 
 export default function TermsPage() {
   return (
-    <main className="bg-brand-dark text-white min-h-screen pt-32 pb-24 px-6 font-body">
-      <motion.div
-        initial={{ opacity: 0, y: 30 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.6, ease: "easeOut" }}
-        className="max-w-4xl mx-auto"
-      >
-        <h1 className="font-display text-4xl md:text-5xl font-bold mb-10 leading-tight">
-          Terms and Conditions
-        </h1>
+    <main className="bg-brand-charcoal text-white font-body pt-32 pb-24 px-6 min-h-screen">
+      <div className="max-w-4xl mx-auto">
+        <h1 className="font-display text-4xl md:text-5xl font-bold mb-10 leading-tight">Terms and Conditions</h1>
+        
+        <div className="space-y-8">
+          <section>
+            <h2 className="font-display text-2xl font-bold mb-4 text-brand-pink">Website Usage</h2>
+            <p className="text-brand-gray leading-relaxed text-lg">
+              Welcome to Clothory Apparel. By accessing, browsing, or purchasing from our website, you agree to be bound by these Terms and Conditions. All digital content, graphic designs, text, and logos displayed on this site are the exclusive intellectual property of Clothory Apparel.
+            </p>
+          </section>
 
-        <section className="mb-8">
-          <h2 className="font-display text-2xl font-bold mb-4 text-brand-teal">1. Overview</h2>
-          <p className="text-brand-gray text-lg leading-relaxed">
-            This website is operated by Calvexa Home Living. By visiting our site and/or purchasing something from us, you engage in our "Service" and agree to be bound by the following terms and conditions.
-          </p>
-        </section>
-
-        <section className="mb-8">
-          <h2 className="font-display text-2xl font-bold mb-4 text-brand-teal">2. Online Store Terms</h2>
-          <p className="text-brand-gray text-lg leading-relaxed">
-            You may not use our products for any illegal or unauthorized purpose nor may you, in the use of the Service, violate any laws in your jurisdiction. A breach or violation of any of the Terms will result in an immediate termination of your Services.
-          </p>
-        </section>
-
-        <section className="mb-8">
-          <h2 className="font-display text-2xl font-bold mb-4 text-brand-teal">3. Products or Services</h2>
-          <p className="text-brand-gray text-lg leading-relaxed">
-            Certain products or services may be available exclusively online through the website. We have made every effort to display as accurately as possible the colors and images of our products. We cannot guarantee that your computer monitor's display of any color will be accurate.
-          </p>
-        </section>
-
-        <section className="mb-8">
-          <h2 className="font-display text-2xl font-bold mb-4 text-brand-teal">4. Limitation of Liability</h2>
-          <p className="text-brand-gray text-lg leading-relaxed">
-            In no case shall Calvexa Home Living, our directors, or employees be liable for any injury, loss, claim, or any direct, indirect, incidental, punitive, or consequential damages of any kind arising from your use of any of the service or any products procured using the service.
-          </p>
-        </section>
-      </motion.div>
+          <section>
+            <h2 className="font-display text-2xl font-bold mb-4 text-brand-pink">Order Adjustments and Liability</h2>
+            <p className="text-brand-gray leading-relaxed text-lg">
+              We reserve the right to update product availability, modify pricing, refuse service, or cancel orders at our sole discretion (particularly in instances of suspected fraud or pricing inaccuracies). Clothory Apparel shall not be held liable for any direct or indirect damages arising from the use of our products or website.
+            </p>
+          </section>
+        </div>
+      </div>
     </main>
   );
 }

@@ -1,120 +1,137 @@
-export type Product = {
-  id: string;
-  sku: string;
-  name: string;
-  shortDesc: string;
-  fullDesc: string;
-  price: number;
-  category: "Premium Themes" | "E-Commerce Plugins" | "Performance Tools" | "Security Tools" | "Marketing Tools" | "Utility Plugins";
-};
-
-export const products: Product[] = [
+export const products = [
   {
-    id: "1",
-    sku: "PHC-THM-001",
-    name: "Aura Multipurpose Theme",
-    shortDesc: "Lightweight, customizable WP theme.",
-    fullDesc: "Build any website with Aura. Featuring a drag-and-drop builder, 50+ pre-designed templates, and a bloat-free codebase, this theme guarantees blazing-fast load times and seamless responsiveness.",
-    price: 59.00,
-    category: "Premium Themes",
+    id: "CTH-WHT-001",
+    name: "Signature Pink Cotton Tee",
+    shortDesc: "Essential everyday pink tee.",
+    fullDesc: "Crafted from 100% combed organic cotton, this classic tee offers a breathable, relaxed fit. Pre-shrunk and exceptionally durable, it serves as the perfect minimalist base layer.",
+    price: 28.00,
+    sku: "CTH-WHT-001",
+    category: "Women's Basics"
   },
   {
-    id: "2",
-    sku: "PHC-PLG-001",
-    name: "HiveCart Checkout Pro",
-    shortDesc: "Optimize your WooCommerce checkout.",
-    fullDesc: "Reduce cart abandonment by up to 30%. HiveCart Pro offers a customizable one-page checkout, express payment integrations (Apple Pay, Google Pay), and dynamic order bumps.",
-    price: 49.00,
-    category: "E-Commerce Plugins",
+    id: "CTH-DRS-002",
+    name: "Midnight Navy Wrap Dress",
+    shortDesc: "Flattering mid-length wrap dress.",
+    fullDesc: "Made from flowy, lightweight chiffon, this dress features a universally flattering wrap silhouette, an adjustable waist tie, and a subtle V-neckline. Perfect for office wear or evening dinners.",
+    price: 72.00,
+    sku: "CTH-DRS-002",
+    category: "Women's Dresses"
   },
   {
-    id: "3",
-    sku: "PHC-PLG-002",
-    name: "SpeedBoost Cache Master",
-    shortDesc: "Advanced caching for peak performance.",
-    fullDesc: "Instantly improve your core web vitals. SpeedBoost includes minification, lazy loading, and advanced page caching to ensure your site loads in under a second.",
-    price: 39.00,
-    category: "Performance Tools",
+    id: "CTH-DNM-003",
+    name: "Classic Straight-Leg Denim",
+    shortDesc: "Vintage wash structured jeans.",
+    fullDesc: "Premium high-waisted jeans offering comfortable stretch while retaining their shape. Designed with classic five-pocket styling and a timeless vintage blue wash.",
+    price: 85.00,
+    sku: "CTH-DNM-003",
+    category: "Bottoms"
   },
   {
-    id: "4",
-    sku: "PHC-PLG-003",
-    name: "SecureHive Defender",
-    shortDesc: "All-in-one firewall and malware scanner.",
-    fullDesc: "Protect your website from brute-force attacks and malware. Features real-time IP blacklisting, two-factor authentication (2FA), and daily automated security scans.",
-    price: 69.00,
-    category: "Security Tools",
+    id: "CTH-SHR-004",
+    name: "Men's Crisp Oxford Shirt",
+    shortDesc: "Versatile long-sleeve Oxford.",
+    fullDesc: "Expertly tailored for a smart-casual aesthetic. Features a classic button-down collar, a single chest pocket, and a specialized wrinkle-resistant finish for effortless care.",
+    price: 60.00,
+    sku: "CTH-SHR-004",
+    category: "Men's Wear"
   },
   {
-    id: "5",
-    sku: "PHC-THM-002",
-    name: "Luma Portfolio Theme",
-    shortDesc: "Elegant theme for creatives and agencies.",
-    fullDesc: "Showcase your work beautifully. Luma features smooth page transitions, masonry grid layouts, and deep integration with Elementor for pixel-perfect portfolio design.",
-    price: 45.00,
-    category: "Premium Themes",
+    id: "CTH-KNT-005",
+    name: "Chunky Knit Cardigan",
+    shortDesc: "Oversized cozy wool-blend sweater.",
+    fullDesc: "Wrap yourself in ultimate comfort with our signature oversized cardigan. Features deep side pockets, a heavy gauge knit, and durable tortoiseshell buttons.",
+    price: 95.00,
+    sku: "CTH-KNT-005",
+    category: "Outerwear"
   },
   {
-    id: "6",
-    sku: "PHC-PLG-004",
-    name: "SEO Optimizer Pro",
-    shortDesc: "Rank higher on search engines.",
-    fullDesc: "Take the guesswork out of on-page SEO. Includes advanced schema markup generation, keyword density tracking, and automatic XML sitemap updates.",
-    price: 55.00,
-    category: "Performance Tools",
-  },
-  {
-    id: "7",
-    sku: "PHC-PLG-005",
-    name: "HiveMail Newsletter Builder",
-    shortDesc: "Native email marketing for WordPress.",
-    fullDesc: "Build, send, and track stunning email campaigns directly from your dashboard. Features an intuitive drag-and-drop email designer and deep WooCommerce integration for abandoned cart recovery.",
-    price: 79.00,
-    category: "Marketing Tools",
-  },
-  {
-    id: "8",
-    sku: "PHC-THM-003",
-    name: "Nova Corporate Theme",
-    shortDesc: "Professional business directory theme.",
-    fullDesc: "Perfect for corporate sites and directories. Nova includes built-in appointment booking, team member modules, and customizable pricing tables.",
-    price: 59.00,
-    category: "Premium Themes",
-  },
-  {
-    id: "9",
-    sku: "PHC-PLG-006",
-    name: "FlexiForms Builder",
-    shortDesc: "Advanced drag-and-drop form creator.",
-    fullDesc: "Create complex multi-step forms, surveys, and payment collection forms effortlessly. Includes conditional logic and integrates with Zapier and Mailchimp.",
+    id: "CTH-ACC-006",
+    name: "Sleek Leather Waist Belt",
+    shortDesc: "Black leather belt with gold hardware.",
+    fullDesc: "A minimalist, genuine leather belt designed to cinch your waist or secure your favorite denim. Finished with a brushed-gold rectangular buckle for a touch of elegance.",
     price: 35.00,
-    category: "Utility Plugins",
+    sku: "CTH-ACC-006",
+    category: "Accessories"
   },
   {
-    id: "10",
-    sku: "PHC-PLG-007",
-    name: "Hive Backup Sync",
-    shortDesc: "Automated cloud backup solution.",
-    fullDesc: "Never lose your data again. Schedule daily or weekly backups and send them directly to Google Drive, Dropbox, or Amazon S3 with one click restoration.",
-    price: 29.00,
-    category: "Utility Plugins",
+    id: "CTH-ATH-007",
+    name: "Premium Athleisure Joggers",
+    shortDesc: "Tapered, ultra-soft sweatpants.",
+    fullDesc: "Designed for both active days and lounging. These joggers feature an elastic drawstring waist, deep pockets, and a modern tapered ankle.",
+    price: 50.00,
+    sku: "CTH-ATH-007",
+    category: "Activewear"
   },
   {
-    id: "11",
-    sku: "PHC-PLG-008",
-    name: "Storefront Filter Pro",
-    shortDesc: "Advanced AJAX product filtering.",
-    fullDesc: "Help your customers find exactly what they want. Add dynamic, instant-loading sidebars that filter WooCommerce products by price, category, attributes, and custom tags.",
+    id: "CTH-TOP-008",
+    name: "Mulberry Silk Camisole",
+    shortDesc: "Elegant V-neck silk top.",
+    fullDesc: "Add luxury to your daily rotation with this 100% pure mulberry silk cami. Features delicate adjustable spaghetti straps and a gentle, flattering drape.",
     price: 45.00,
-    category: "E-Commerce Plugins",
+    sku: "CTH-TOP-008",
+    category: "Women's Tops"
   },
   {
-    id: "12",
-    sku: "PHC-THM-004",
-    name: "Chroma Blog Theme",
-    shortDesc: "Minimalist, typography-focused blog theme.",
-    fullDesc: "Designed for writers and publishers. Chroma prioritizes readability with an ultra-clean layout, dark mode toggle, and seamless Gutenberg block support.",
-    price: 39.00,
-    category: "Premium Themes",
+    id: "CTH-BAG-009",
+    name: "Canvas Weekend Getaway Tote",
+    shortDesc: "Durable, spacious travel bag.",
+    fullDesc: "Your reliable weekend companion. This heavy-duty canvas tote features reinforced shoulder straps, a water-resistant interior lining, and ample space for essentials.",
+    price: 65.00,
+    sku: "CTH-BAG-009",
+    category: "Accessories"
   },
+  {
+    id: "CTH-OUT-010",
+    name: "Tailored Linen Summer Blazer",
+    shortDesc: "Breathable, lightweight blazer.",
+    fullDesc: "An unlined, highly breathable blazer crafted from pure linen. Features a modern tailored fit, classic notch lapels, and double back vents for comfort.",
+    price: 120.00,
+    sku: "CTH-OUT-010",
+    category: "Outerwear"
+  },
+  {
+    id: "CTH-SKT-011",
+    name: "Ribbed Knit Midi Skirt",
+    shortDesc: "Form-fitting stretch midi skirt.",
+    fullDesc: "A versatile, high-waisted ribbed skirt that hugs your curves comfortably. Side slit detail allows for easy movement and a modern aesthetic.",
+    price: 48.00,
+    sku: "CTH-SKT-011",
+    category: "Bottoms"
+  },
+  {
+    id: "CTH-CHN-012",
+    name: "Men's Essential Chinos",
+    shortDesc: "Slim-fit stretch cotton trousers.",
+    fullDesc: "The ultimate everyday pant for the modern man. Made with a hint of elastane for stretch, featuring a flat front and a clean, slim silhouette.",
+    price: 55.00,
+    sku: "CTH-CHN-012",
+    category: "Men's Wear"
+  },
+  {
+    id: "CTH-ACC-013",
+    name: "Blush Pink Beanie",
+    shortDesc: "Soft knit winter hat.",
+    fullDesc: "Keep warm in style with this ribbed knit beanie in our signature Clothory pink. Made from a hypoallergenic acrylic blend that won't itch.",
+    price: 22.00,
+    sku: "CTH-ACC-013",
+    category: "Accessories"
+  },
+  {
+    id: "CTH-OUT-014",
+    name: "Oversized Denim Jacket",
+    shortDesc: "Vintage-inspired trucker jacket.",
+    fullDesc: "A timeless wardrobe staple. This durable denim jacket features an oversized fit perfect for layering, branded metallic buttons, and dual chest pockets.",
+    price: 90.00,
+    sku: "CTH-OUT-014",
+    category: "Outerwear"
+  },
+  {
+    id: "CTH-DRS-015",
+    name: "Satin Slip Dress",
+    shortDesc: "Elegant cowl-neck evening dress.",
+    fullDesc: "Channel effortless glamour in this sleek satin slip dress. Features a delicate cowl neckline and a bias cut that drapes beautifully across the body.",
+    price: 88.00,
+    sku: "CTH-DRS-015",
+    category: "Women's Dresses"
+  }
 ];
