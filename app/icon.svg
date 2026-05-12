@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <rect width="200" height="200" rx="32" fill="#1A1A24"/>
+  <!-- A1 (left) -->
+  <path d="M75 22 L22 178" stroke="#FF748C" stroke-width="7" stroke-linecap="round"/>
+  <path d="M75 22 L128 178" stroke="#FF748C" stroke-width="7" stroke-linecap="round"/>
+  <line x1="45" y1="128" x2="107" y2="128" stroke="#FF748C" stroke-width="7" stroke-linecap="round"/>
+  <!-- A2 (right) -->
+  <path d="M125 22 L72 178" stroke="#FF748C" stroke-width="7" stroke-linecap="round"/>
+  <path d="M125 22 L178 178" stroke="#FF748C" stroke-width="7" stroke-linecap="round"/>
+  <line x1="93" y1="128" x2="155" y2="128" stroke="#FF748C" stroke-width="7" stroke-linecap="round"/>
+</svg>

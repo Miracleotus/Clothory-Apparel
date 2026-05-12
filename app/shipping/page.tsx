@@ -18,7 +18,7 @@ export default function ShippingPage() {
         <section className="mb-8">
           <h2 className="font-display text-2xl font-bold mb-4 text-brand-pink">Processing and Delivery Timelines</h2>
           <p className="text-brand-gray text-lg leading-relaxed">
-            Clothory Apparel processes and dispatches all orders within 1-2 business days. During checkout, you may select between standard shipping (estimated 3-5 business days) and expedited shipping (estimated 1-2 business days).
+            Attan Asia processes and dispatches all orders within 1-2 business days. During checkout, you may select between standard shipping (estimated 3-5 business days) and expedited shipping (estimated 1-2 business days).
           </p>
         </section>
 

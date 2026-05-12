@@ -1,12 +1,12 @@
 @import "tailwindcss";
 
 @theme {
-  /* Clothory Apparel Brand Colors */
+  /* Attan Asia Brand Colors */
   --color-brand-pink: #FF748C;
   --color-brand-charcoal: #1A1A24;
   --color-brand-gray: #9CA3AF;
 
-  /* Clothory Apparel Brand Fonts */
+  /* Attan Asia Brand Fonts */
   --font-display: var(--font-playfair), serif;
   --font-body: var(--font-inter), sans-serif;
 }

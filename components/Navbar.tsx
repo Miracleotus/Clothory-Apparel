@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { Menu, X, ShoppingCart } from "lucide-react";
 import { useCart } from "@/context/CartContext";
+import { useCurrency } from "@/context/CurrencyContext";
 import { motion, AnimatePresence } from "framer-motion";
 
 const links = [
@@ -17,6 +18,7 @@ const links = [
 export default function Navbar() {
   const [open, setOpen] = useState(false);
   const { totalItems } = useCart();
+  const { currency, setCurrency } = useCurrency();
 
   return (
     <nav className="fixed top-0 w-full z-50 bg-brand-charcoal/95 backdrop-blur-md border-b border-white/10">
@@ -24,15 +26,15 @@ export default function Navbar() {
 
         {/* LOGO */}
         <Link href="/" className="flex items-center gap-3 group">
-          <Image 
-            src="/logo.png" 
-            alt="Clothory Apparel Logo" 
-            width={40} 
-            height={40} 
-            className="group-hover:scale-105 transition-transform object-contain" 
+          <Image
+            src="/logo.svg"
+            alt="Attan Asia Logo"
+            width={40}
+            height={40}
+            className="group-hover:scale-105 transition-transform object-contain"
           />
           <span className="font-display text-xl font-bold tracking-tight bg-linear-to-r from-brand-pink to-brand-pink/80 bg-clip-text text-transparent">
-            CLOTHORY APPAREL
+            Attan Asia
           </span>
         </Link>
 
@@ -47,6 +49,30 @@ export default function Navbar() {
               {l.label}
             </Link>
           ))}
+
+          {/* Currency Switcher */}
+          <div className="flex items-center gap-1 border border-white/15 rounded-full p-1 text-xs font-bold">
+            <button
+              onClick={() => setCurrency("USD")}
+              className={`px-3 py-1 rounded-full transition-colors ${
+                currency === "USD"
+                  ? "bg-brand-pink text-brand-charcoal"
+                  : "text-brand-gray hover:text-white"
+              }`}
+            >
+              USD
+            </button>
+            <button
+              onClick={() => setCurrency("NGN")}
+              className={`px-3 py-1 rounded-full transition-colors ${
+                currency === "NGN"
+                  ? "bg-brand-pink text-brand-charcoal"
+                  : "text-brand-gray hover:text-white"
+              }`}
+            >
+              NGN
+            </button>
+          </div>
 
           {/* Cart Icon */}
           <Link href="/cart" className="relative text-brand-gray hover:text-brand-pink transition-colors">
@@ -68,6 +94,30 @@ export default function Navbar() {
 
         {/* Mobile Toggle */}
         <div className="md:hidden flex items-center gap-4">
+          {/* Mobile Currency Switcher */}
+          <div className="flex items-center gap-0.5 border border-white/15 rounded-full p-0.5 text-xs font-bold">
+            <button
+              onClick={() => setCurrency("USD")}
+              className={`px-2 py-1 rounded-full transition-colors ${
+                currency === "USD"
+                  ? "bg-brand-pink text-brand-charcoal"
+                  : "text-brand-gray"
+              }`}
+            >
+              $
+            </button>
+            <button
+              onClick={() => setCurrency("NGN")}
+              className={`px-2 py-1 rounded-full transition-colors ${
+                currency === "NGN"
+                  ? "bg-brand-pink text-brand-charcoal"
+                  : "text-brand-gray"
+              }`}
+            >
+              ₦
+            </button>
+          </div>
+
           <Link href="/cart" className="relative text-brand-gray">
             <ShoppingCart size={22} />
             {totalItems > 0 && (

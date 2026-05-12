@@ -5,6 +5,7 @@ import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { CartProvider } from "@/context/CartContext";
+import { CurrencyProvider } from "@/context/CurrencyContext";
 
 const playfair = Playfair_Display({
   subsets: ["latin"],
@@ -17,7 +18,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Clothory Apparel | Style That Speaks for Itself.",
+  title: "Attan Asia | Style That Speaks for Itself.",
   description: "Discover thoughtfully curated fashion that effortlessly blends everyday comfort with undeniable modern style.",
 };
 
@@ -29,11 +30,13 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${playfair.variable} ${inter.variable}`}>
       <body className="bg-brand-charcoal text-white antialiased" suppressHydrationWarning>
-        <CartProvider>
-          <Navbar />
-          {children}
-          <Footer />
-        </CartProvider>
+        <CurrencyProvider>
+          <CartProvider>
+            <Navbar />
+            {children}
+            <Footer />
+          </CartProvider>
+        </CurrencyProvider>
       </body>
     </html>
   );

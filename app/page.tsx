@@ -78,7 +78,7 @@ export default function HomePage() {
             Style That Speaks for Itself.
           </h1>
           <p className="text-brand-gray max-w-2xl text-lg mb-10 leading-relaxed">
-            Discover thoughtfully curated fashion that effortlessly blends everyday comfort with undeniable modern style. Upgrade your wardrobe with Clothory Apparel.
+            Discover thoughtfully curated fashion that effortlessly blends everyday comfort with undeniable modern style. Upgrade your wardrobe with Attan Asia.
           </p>
           <Link
             href="/shop"
@@ -101,7 +101,7 @@ export default function HomePage() {
           Redefining the Modern Wardrobe
         </h2>
         <p className="text-brand-gray text-lg leading-relaxed">
-          At Clothory Apparel, we believe your clothing is an extension of your identity. We are dedicated to creating high-quality, accessible fashion that empowers you to look and feel your absolute best, no matter where the day takes you.
+          At Attan Asia, we believe your clothing is an extension of your identity. We are dedicated to creating high-quality, accessible fashion that empowers you to look and feel your absolute best, no matter where the day takes you.
         </p>
       </motion.section>
 
@@ -147,14 +147,14 @@ export default function HomePage() {
 
       {/* WHY CHOOSE US */}
       <section className="max-w-6xl mx-auto px-6 py-24">
-        <motion.h2 
+        <motion.h2
           initial="initial"
           whileInView="whileInView"
           viewport={{ once: true, margin: "-50px" }}
           variants={fadeInUp}
           className="font-display text-4xl font-bold text-center mb-16"
         >
-          The <span className="text-brand-pink">Clothory Difference</span>
+          The <span className="text-brand-pink">Attan Asia Difference</span>
         </motion.h2>
         <p className="text-brand-gray text-center max-w-2xl mx-auto mb-16 text-lg">
           We do not just manufacture clothes; we craft lasting experiences. By sourcing premium fabrics, partnering with ethical manufacturers, and focusing on timeless, versatile designs, we ensure that quality, comfort, and conscience are stitched into every single garment.
@@ -230,7 +230,7 @@ export default function HomePage() {
           Ready to Elevate Your Everyday Look?
         </h2>
         <p className="text-brand-gray max-w-xl mx-auto mb-10 text-lg">
-          Join the Clothory community today. Subscribe to our newsletter to receive exclusive updates, styling tips, and 15% off your very first order.
+          Join the Attan Asia community today. Subscribe to our newsletter to receive exclusive updates, styling tips, and 15% off your very first order.
         </p>
         <Link
           href="#subscribe"

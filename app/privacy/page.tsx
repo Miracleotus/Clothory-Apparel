@@ -1,8 +1,8 @@
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | Clothory Apparel",
-  description: "Privacy Policy for Clothory Apparel.",
+  title: "Privacy Policy | Attan Asia",
+  description: "Privacy Policy for Attan Asia.",
 };
 
 export default function PrivacyPage() {
@@ -15,7 +15,7 @@ export default function PrivacyPage() {
           <section>
             <h2 className="font-display text-2xl font-bold mb-4 text-brand-pink">Information Collection and Use</h2>
             <p className="text-brand-gray leading-relaxed text-lg">
-              At Clothory Apparel, protecting your privacy is our highest priority. We collect personal information, including your name, email address, shipping destination, and payment details, strictly to process your transactions and enhance your shopping experience. We employ industry-standard encryption protocols to ensure your data is secure during checkout.
+              At Attan Asia, protecting your privacy is our highest priority. We collect personal information, including your name, email address, shipping destination, and payment details, strictly to process your transactions and enhance your shopping experience. We employ industry-standard encryption protocols to ensure your data is secure during checkout.
             </p>
           </section>
 

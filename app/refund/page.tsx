@@ -1,8 +1,8 @@
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Refund Policy | Clothory Apparel",
-  description: "Refund Policy for Clothory Apparel.",
+  title: "Refund Policy | Attan Asia",
+  description: "Refund Policy for Attan Asia.",
 };
 
 export default function RefundPage() {
@@ -15,7 +15,7 @@ export default function RefundPage() {
           <section>
             <h2 className="font-display text-2xl font-bold mb-4 text-brand-pink">Returns and Exchanges</h2>
             <p className="text-brand-gray leading-relaxed text-lg">
-              We want you to be thrilled with your Clothory Apparel purchase. If you are not entirely satisfied, we gladly accept returns and exchanges within 30 days of the delivery date. To be eligible, items must remain unworn, unwashed, and in their original condition with all brand tags securely attached.
+              We want you to be thrilled with your Attan Asia purchase. If you are not entirely satisfied, we gladly accept returns and exchanges within 30 days of the delivery date. To be eligible, items must remain unworn, unwashed, and in their original condition with all brand tags securely attached.
             </p>
           </section>
 

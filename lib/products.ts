@@ -1,4 +1,14 @@
-export const products = [
+export type Product = {
+  id: string;
+  name: string;
+  shortDesc: string;
+  fullDesc: string;
+  price: number;
+  sku: string;
+  category: string;
+};
+
+export const products: Product[] = [
   {
     id: "CTH-WHT-001",
     name: "Signature Pink Cotton Tee",
@@ -111,7 +121,7 @@ export const products = [
     id: "CTH-ACC-013",
     name: "Blush Pink Beanie",
     shortDesc: "Soft knit winter hat.",
-    fullDesc: "Keep warm in style with this ribbed knit beanie in our signature Clothory pink. Made from a hypoallergenic acrylic blend that won't itch.",
+    fullDesc: "Keep warm in style with this ribbed knit beanie in our signature Attan Asia pink. Made from a hypoallergenic acrylic blend that won't itch.",
     price: 22.00,
     sku: "CTH-ACC-013",
     category: "Accessories"
